@@ -1,0 +1,17 @@
+# See https://help.github.com/ignore-files/ for more about ignoring files.
+
+# dependencies
+vendor/
+
+# misc
+.DS_Store
+.env
+/.idea
+.php-cs-fixer.cache
+*.swp
+
+# dependency lock file
+composer.lock
+
+# overrides for local tooling
+/phpstan.neon
